@@ -1,0 +1,12 @@
+{
+  "name": "fe-kit",
+  "private": false,
+  "scripts": {},
+  "devDependencies": {
+    "turbo": "2.9.15",
+    "typescript": "5.9.3"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
